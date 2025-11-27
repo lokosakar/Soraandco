@@ -1,0 +1,119 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+/* ============================
+    LUXURY GOLD SELECT FIX
+   ============================ */
+
+/* Background Select (default) */
+.ant-select-selector {
+  background-color: #141414 !important;
+  border: 1px solid #d4af37 !important;
+  color: #d4af37 !important;
+}
+
+/* Text in select */
+.ant-select-selection-item {
+  color: #d4af37 !important;
+}
+
+/* Placeholder */
+.ant-select-selection-placeholder {
+  color: #d4af37 !important;
+  opacity: 0.8;
+}
+
+/* Arrow icon */
+.ant-select-arrow {
+  color: #d4af37 !important;
+}
+
+/* Dropdown menu */
+.ant-select-dropdown {
+  background-color: #141414 !important;
+  border: 1px solid #d4af37 !important;
+}
+
+/* Dropdown list items */
+.ant-select-item {
+  background-color: #141414 !important;
+  color: #d4af37 !important;
+}
+
+/* Hover item */
+.ant-select-item-option-active {
+  background-color: #222 !important;
+  color: #d4af37 !important;
+}
+
+/* Selected item */
+.ant-select-item-option-selected {
+  background-color: #d4af37 !important;
+  color: #000 !important;
+  font-weight: 600;
+}
+.skeleton-img {
+  height: 260px;
+  width: 100%;
+  background: linear-gradient(90deg, #222, #333, #222);
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 14px;
+}
+
+.skeleton-text {
+  height: 18px;
+  width: 70%;
+  background: linear-gradient(90deg, #222, #333, #222);
+  margin-top: 15px;
+  border-radius: 8px;
+  animation: shimmer 1.5s infinite linear;
+}
+
+.skeleton-text.small {
+  height: 14px;
+  width: 50%;
+}
+
+@keyframes shimmer {
+  0% { background-position: -200px 0; }
+  100% { background-position: 200px 0; }
+}
